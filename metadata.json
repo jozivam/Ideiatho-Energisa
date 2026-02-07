@@ -1,0 +1,9 @@
+{
+  "name": " Energisa Segurança 23",
+  "description": "Um aplicativo intuitivo para cidadãos reportarem riscos elétricos, acompanharem seus relatos e aprenderem dicas de segurança essenciais.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
